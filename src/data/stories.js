@@ -420,7 +420,134 @@ const rawStories = [
           "https://images.unsplash.com/photo-1756639292737-f2c89a3ab5bb?auto=format&fit=crop&w=1000&q=80",
       },
     ]
-  }
+  },
+  {
+  no: "02",
+  title: "The Journey Beyond the Mountains",
+  tagline:
+    "He went looking for Shiva in the mountains. He returned having found himself.",
+  tags: ["Spiritual", "Survival", "Adventure", "Mystery"],
+  readTime: "18 min read",
+  image:
+    "",
+  heroQuote: ["I went looking for God. I found myself instead."],
+
+  chapters: [
+    {
+      title: "The Billionaire Who Still Felt Empty",
+      paragraphs: [
+        "Adarsh had everything most people could only dream of—a billion-dollar empire, international businesses, a private jet and a life surrounded by luxury. Yet somewhere inside, he still carried the pain of his broken relationship. While returning from Russia after closing a massive international deal, he found himself thinking about the past, especially the time he had visited Amarnath hoping to experience the divine ice formation of Shiva but returned without getting the darshan. Soon after coming home, he discovered his girlfriend's betrayal, and the memory had remained buried inside him ever since.",
+        "Lost in his thoughts, Adarsh suddenly heard the pilot ask him to look toward the left side of the aircraft. Below them stretched the enormous snow-covered mountains surrounding the Amarnath region. The sight immediately brought back his childhood memories and the unfinished desire he had carried for years. But before he could say anything, the aircraft was violently struck by something. The plane shook, alarms began ringing and the pilot desperately fought to regain control."
+      ],
+      reflection:
+        "Sometimes the life you built can disappear in a single moment, leaving you alone with what truly matters.",
+      image: ""
+    },
+
+    {
+      title: "The Fall",
+      paragraphs: [
+        "The pilot managed to stabilize the aircraft temporarily, but the plane continued losing altitude toward the mountains. Through the window, Adarsh noticed the frozen landscape and the waters of Sheshnag Lake below. The pilot warned him that a crash was almost unavoidable. With the aircraft dangerously close to the ground, Adarsh made an impossible decision. He opened the emergency exit and jumped.",
+        "The fall lasted only moments, but the impact with the freezing waters of Sheshnag Lake knocked him unconscious. When Adarsh finally opened his eyes, his body was numb, his vision was blurred and the cold was becoming unbearable. Far across the mountains, black smoke rose into the sky from the crashed aircraft. He realized that he was completely alone, with no immediate rescue, no communication and no idea whether anyone else had survived."
+      ],
+      reflection:
+        "Sometimes survival begins the moment you realize there is nobody left to save you.",
+      image: ""
+    },
+
+    {
+      title: "The Forbidden Winter",
+      paragraphs: [
+        "After struggling through the snow, Adarsh slowly understood where he was. He had landed somewhere along the Pahalgam-to-Amarnath route, but the realization brought another problem—the pilgrimage season was over. There were no crowds, no shops, no ponies and no normal support systems. The entire route was buried beneath winter snow, leaving only enormous mountains, frozen rivers and dangerous wilderness.",
+        "His first instinct was to find a way toward Chandanwari and escape the region. But while standing beneath the mountains, his childhood memories returned. He remembered how badly he had wanted to see Shiva's ice formation during his earlier visit and how he had returned without getting the darshan. Looking toward the mountains, Adarsh made a decision that even he couldn't explain. He would continue toward Amarnath, no matter how dangerous the journey became."
+      ],
+      reflection:
+        "When the destination becomes more important than comfort, even fear starts losing its power.",
+      image: ""
+    },
+
+    {
+      title: "The First Night",
+      paragraphs: [
+        "While searching for shelter, Adarsh discovered a ruined tin structure that was barely standing. It was enough to protect him from some of the freezing wind, so he decided to spend the night there. But without a proper blanket, heating system or adequate food, the temperature quickly became unbearable. His body shook uncontrollably and sleep became almost impossible.",
+        "The billionaire who once slept inside luxury hotels now spent the night curled up on a cold floor inside a ruined shelter, listening to the violent mountain wind outside. For the first time, his wealth meant absolutely nothing. When morning finally arrived, Adarsh forced himself to stand, tightened his backpack and started walking again. His body was exhausted, but something inside him had become strangely determined."
+      ],
+      reflection:
+        "The mountains had taken away his comfort, but they were slowly revealing his strength.",
+      image: ""
+    },
+
+    {
+      title: "Through the White Hell",
+      paragraphs: [
+        "Adarsh continued deeper into the mountains, crossing steep cliffs, frozen pathways and enormous stretches of untouched snow. He climbed toward Ganesh Top and realized just how isolated he had become. To keep himself warm, he sometimes continued trekking even after sunset, using movement to fight the freezing temperature. But the mountains became increasingly dangerous as heavy snowfall, avalanches and landslides repeatedly blocked his route.",
+        "His food and water were slowly disappearing, while every step became more painful. Several times he nearly lost his balance on icy slopes, but he kept moving. He no longer thought about money, business or his failed relationship. His entire world had become one destination—the Amarnath Cave. Whenever exhaustion told him to stop, he remembered the little boy who had once returned without seeing Shiva and took another step."
+      ],
+      reflection:
+        "When everything unnecessary disappears, one purpose can become powerful enough to keep a person alive.",
+      image: ""
+    },
+
+    {
+      title: "Panchtarni",
+      paragraphs: [
+        "After almost two days of brutal trekking, Adarsh finally reached Panchtarni. There he discovered a few abandoned army shelters that offered some protection from the freezing wind. He sat down, removed his boots with difficulty and saw how badly his feet had swollen. He had barely taken proper care of himself for days, and hunger, thirst and exhaustion were now affecting every part of his body.",
+        "For the first time, Adarsh accepted that he might actually die in these mountains. Yet instead of turning back, he quietly accepted whatever fate awaited him. If his journey was going to end, he wanted to reach the place he had been searching for all his life. The next morning, despite his damaged feet and exhausted body, he stood up and began the final stretch toward Amarnath."
+      ],
+      reflection:
+        "Sometimes acceptance doesn't mean giving up; it means becoming fearless about whatever comes next.",
+      image: ""
+    },
+
+    {
+      title: "The Cave",
+      paragraphs: [
+        "The final stretch was the hardest part of the journey. Adarsh's feet were swollen, his body was severely fatigued and every step felt like it could be his last. Then, through the mountains, he finally saw the great Amarnath Cave. For a moment he simply stood there, unable to believe that he had actually reached it. His exhaustion seemed to disappear and he started moving faster, stumbling several times but refusing to stop.",
+        "Before entering, Adarsh performed a ritual cleansing in the freezing water despite the unbearable temperature. He then prepared himself and climbed the final steps toward the sacred cave. The flowers he had collected from the mountains were still in his hands. When he finally saw the divine ice formation of Shiva, the flowers slipped from his fingers and Adarsh collapsed on the ground. He began crying uncontrollably, overwhelmed by five days of suffering, faith, memories and the feeling that he had finally reached the place he had been searching for."
+      ],
+      reflection:
+        "After walking through darkness for days, sometimes one moment of light is enough to make every wound feel worth it.",
+      image: ""
+    },
+
+    {
+      title: "Five Days",
+      paragraphs: [
+        "Adarsh did not leave the cave immediately. One day became two, then three, and eventually five days passed. Completely separated from his businesses, wealth and ordinary life, he finally had nothing left except his thoughts and his faith. He spoke silently about his childhood, his failures, his relationship, his loneliness and every question he had carried for years. He cried, meditated and spent hours simply sitting in silence.",
+        "Something inside him gradually changed. For the first time, Adarsh stopped demanding answers from life. He simply felt peaceful. One night, while sleeping, he dreamed of Shiva's feet and woke up with tears in his eyes. He noticed a small amount of melted ice water touching his face and interpreted it as a deeply personal gesture of grace. Adarsh folded his hands, thanked Shiva and finally decided that it was time to return."
+      ],
+      reflection:
+        "He came to the mountains searching for a divine answer and found peace without needing one.",
+      image: ""
+    },
+
+    {
+      title: "The Journey Back",
+      paragraphs: [
+        "The journey toward Baltal proved almost as dangerous as the journey toward the cave. Heavy snowfall had changed the landscape, while avalanches and landslides made several sections extremely difficult to cross. Adarsh was physically exhausted, but mentally he was completely different from the man who had entered the mountains. He no longer fought every obstacle with anger. He observed the mountain, waited when necessary and moved when the conditions allowed him to.",
+        "After nearly two more days of trekking, Adarsh finally saw the Baltal camp from a great distance. The army personnel could barely identify him against the enormous white mountains. He continued walking for hours, stumbling repeatedly as his strength disappeared. After almost eight hours of continuous movement, he finally reached within a short distance of the army camp and collapsed into the snow."
+      ],
+      reflection:
+        "The return journey proved that the person who left the mountain was no longer the same person who entered it.",
+      image: ""
+    },
+
+    {
+      title: "The Man Who Came Back",
+      paragraphs: [
+        "Adarsh woke up inside an army medical shelter and slowly realized that he had been rescued. The army personnel recognized him almost immediately because he was one of India's most well-known billionaires. They explained that rescue teams had investigated the aircraft crash and discovered the bodies of the pilot and airhostess, along with evidence that someone had survived and travelled through the mountains.",
+        "The rescue teams had found Adarsh's abandoned belongings, footprints, temporary shelters and other traces that matched the route he described. His impossible journey was finally confirmed. But Adarsh didn't want publicity, interviews or attention. He simply asked the army personnel to keep his spiritual experience private and requested permission to return someday as an ordinary pilgrim.",
+        "Months later, Adarsh's businesses, wealth and luxurious lifestyle remained exactly where they were, but he had changed completely. He began practicing yoga and meditation, became calmer and stopped desperately chasing people and things that no longer belonged in his life. Whenever someone asked him what really happened during that mysterious winter journey, he simply smiled and said, \"Main Bhagwan ko dhoondhne gaya tha... pata chala, mujhe khud ko dhoondhna tha.\""
+      ],
+      reflection:
+        "The greatest journey wasn't the one across the mountains. It was the journey back to himself.",
+      image: ""
+    }
+  ],
+
+  closingQuote:
+    "Sometimes life destroys the path you planned so you can finally discover the path you were meant to walk."
+}
 ];
 
 export const stories = rawStories.map(withStoryImages);
