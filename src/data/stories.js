@@ -422,7 +422,7 @@ const rawStories = [
     ]
   },
   {
-  no: "02",
+  no: "07",
   title: "The Journey Beyond the Mountains",
   tagline:
     "He went looking for Shiva in the mountains. He returned having found himself.",
