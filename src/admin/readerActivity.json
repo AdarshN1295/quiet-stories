@@ -1,0 +1,11 @@
+﻿{
+  "comments": [
+    { "id": "c1", "name": "Mira S.", "storyNo": "01", "date": "2026-12-08", "body": "I could hear the water in that second chapter. The ending stayed with me the rest of the evening." },
+    { "id": "c2", "name": "Dev P.", "storyNo": "07", "date": "2026-12-06", "body": "I came for the mountain setting and stayed for the quieter moments. That final line landed." },
+    { "id": "c3", "name": "Anya R.", "storyNo": "02", "date": "2026-12-04", "body": "This felt like remembering something that never happened to me." }
+  ],
+  "messages": [
+    { "id": "m1", "name": "Leena N.", "email": "leena@example.com", "subject": "A small hello", "date": "2026-12-08", "body": "I found Quiet Stories on a late-night train and read until my stop. Thank you for keeping this little corner of the internet." },
+    { "id": "m2", "name": "Sam K.", "email": "sam@example.com", "subject": "A question about your stories", "date": "2026-12-05", "body": "Do you ever start with an ending and write your way backwards? I've been thinking about trying it." }
+  ]
+}

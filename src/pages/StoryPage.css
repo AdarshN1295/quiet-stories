@@ -429,14 +429,26 @@
   margin-top: 0.85rem;
 }
 
-/* ============ NOT FOUND ============ */
-.story-not-found {
-  min-height: 60vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 1rem;
-  text-align: center;
-  padding: 2rem;
+.story-comments {
+  width: min(calc(100% - 40px), 760px);
+  margin: 0 auto 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 90px;
+  overflow-wrap: anywhere;
 }
+.story-comments h2 { font: 500 30px/1.2 'Playfair Display', Georgia, serif; }
+.story-comments ul { margin-block: 16px; }
+.story-comments li { padding-block: 12px; border-bottom: 1px solid var(--border); }
+.story-comments li p { margin-top: 4px; white-space: pre-wrap; }
+.story-comments form { display: grid; gap: 12px; margin-top: 18px; }
+.story-comments label { display: grid; gap: 5px; color: var(--text-dim); }
+.story-comments input, .story-comments textarea {
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 9px 11px;
+  color: var(--text);
+}
+.story-comments textarea { resize: vertical; }
+.story-comments button { justify-self: start; cursor: pointer; }

@@ -279,7 +279,7 @@ function StoriesPage() {
             </button>
           ))}
 
-          <button className="filter-pill pill-random" onClick={pickRandomStory}>
+          <button className="filter-pill pill-random" onClick={pickRandomStory} disabled={!stories.length}>
             <Shuffle size={13} />
             Pick Randomly
           </button>

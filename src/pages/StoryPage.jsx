@@ -23,17 +23,12 @@ import "./AboutPage.css";
 import "./StoryPage.css";
 import { useDocumentMeta } from "../lib/useDocumentMeta";
 import { getStorySEO } from "../data/seo";
+import StoryComments from "../components/StoryComments";
+import NotFoundPage from "./NotFoundPage";
 
-// Picks up any .mp3 files dropped into src/music — no code changes needed
-// to add, remove, or rename tracks.
-const musicModules = import.meta.glob("/src/music/*.mp3", {
-  eager: true,
-  query: "?url",
-  import: "default",
-});
-const musicTracks = Object.values(musicModules);
+import { useStoryTracks } from "../music/useStoryTracks.js";
 
-function pickRandomTrack(excludeTrack) {
+function pickRandomTrack(musicTracks, excludeTrack) {
   if (musicTracks.length === 0) return null;
   const options =
     musicTracks.length > 1 && excludeTrack
@@ -45,6 +40,7 @@ function pickRandomTrack(excludeTrack) {
 function StoryPage() {
   const { no } = useParams();
   const story = getStoryByNo(no);
+  const musicTracks = useStoryTracks(story);
   useDocumentMeta(getStorySEO(story));
 
   const [theme, setTheme] = useState("dark");
@@ -67,6 +63,9 @@ function StoryPage() {
 
   useEffect(() => {
     setActiveChapter(0);
+    setPlayingMusic(false);
+    setMusicHint("");
+    currentTrackRef.current = null;
     window.scrollTo({ top: 0 });
   }, [no]);
 
@@ -103,25 +102,14 @@ function StoryPage() {
   }, [story]);
 
   if (!story) {
-    return (
-      <main className={`site ${theme} story-page`}>
-        <div className="grain" />
-        <section className="story-not-found">
-          <h1>Story not found</h1>
-          <p>This one might not have happened after all.</p>
-          <Link to="/stories" className="outline-btn">
-            Back to Stories
-          </Link>
-        </section>
-      </main>
-    );
+    return <NotFoundPage />;
   }
 
   const progress = Math.round(((activeChapter + 1) / story.chapters.length) * 100);
 
   const handleToggleMusic = () => {
     const audio = audioRef.current;
-    if (!audio) return;
+    if (!audio || !musicTracks) return;
 
     if (playingMusic) {
       audio.pause();
@@ -130,13 +118,13 @@ function StoryPage() {
     }
 
     if (musicTracks.length === 0) {
-      setMusicHint("Drop .mp3 files into src/music to enable this.");
+      setMusicHint("No background tracks match this story.");
       setTimeout(() => setMusicHint(""), 3000);
       return;
     }
 
     if (!audio.src) {
-      const track = pickRandomTrack();
+      const track = pickRandomTrack(musicTracks);
       currentTrackRef.current = track;
       audio.src = track;
     }
@@ -152,7 +140,7 @@ function StoryPage() {
 
   const handleTrackEnded = () => {
     const audio = audioRef.current;
-    const nextTrack = pickRandomTrack(currentTrackRef.current);
+    const nextTrack = pickRandomTrack(musicTracks ?? [], currentTrackRef.current);
     if (!audio || !nextTrack) {
       setPlayingMusic(false);
       return;
@@ -339,6 +327,7 @@ function StoryPage() {
             <button
               className="music-btn"
               onClick={handleToggleMusic}
+              disabled={!musicTracks}
             >
               <span className="music-icon">
                 {playingMusic ? <Pause size={13} /> : <Play size={13} />}
@@ -350,6 +339,7 @@ function StoryPage() {
             </button>
 
             <audio
+              key={no}
               ref={audioRef}
               onEnded={handleTrackEnded}
               preload="none"
@@ -491,16 +481,18 @@ function StoryPage() {
             <h3>Share your thoughts</h3>
             <p className="sidebar-subtext">What did this story make you feel?</p>
 
-            <Link to="/say-hello" className="outline-btn note-submit">
-              Share your thoughts
+            <a href="#story-comments" className="outline-btn note-submit">
+              Leave a comment
               <ArrowRight size={14} />
-            </Link>
+            </a>
           </div>
 
         </div>
 
       </div>
 
+
+      <StoryComments key={story.no} storyNo={story.no} />
 
       {/* ================= FOOTER ================= */}
       <footer id="about" className="site-footer">

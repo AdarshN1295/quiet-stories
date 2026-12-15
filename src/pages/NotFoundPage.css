@@ -1,0 +1,65 @@
+﻿.quiet-404 {
+  display: grid;
+  place-items: center;
+  padding: 100px 24px 72px;
+  min-height: 100svh;
+  background:
+    linear-gradient(90deg, rgba(11, 14, 20, .96), rgba(11, 14, 20, .72) 56%, rgba(11, 14, 20, .45)),
+    var(--quiet-404-cover, none) center 46% / cover,
+    var(--bg);
+}
+
+.quiet-404-brand {
+  position: absolute;
+  top: 28px;
+  left: clamp(24px, 7vw, 100px);
+  font: 600 24px/1.15 'Playfair Display', Georgia, serif;
+}
+
+.quiet-404-content {
+  width: min(100%, 950px);
+  padding-left: clamp(0px, 5vw, 70px);
+}
+
+.quiet-404-code {
+  color: var(--text-dim);
+  font: italic 500 clamp(64px, 20vw, 155px)/.95 'Playfair Display', Georgia, serif;
+  letter-spacing: -.06em;
+}
+
+.quiet-404 h1 {
+  margin-block: 16px 12px;
+  font: 500 clamp(32px, 7vw, 62px)/1.1 'Playfair Display', Georgia, serif;
+}
+
+.quiet-404-content > [role='status'] { color: var(--text-dim); font-variant-numeric: tabular-nums; }
+
+.quiet-404-progress {
+  width: min(100%, 340px);
+  height: 3px;
+  margin-top: 15px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: var(--border-strong);
+}
+
+.quiet-404-progress span {
+  display: block;
+  height: 100%;
+  background: var(--text);
+  transform-origin: left;
+  animation: quiet-404-countdown var(--redirect-duration) linear both;
+}
+
+@keyframes quiet-404-countdown {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+.quiet-404-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 26px; }
+.quiet-404-actions button { color: var(--text-dim); cursor: pointer; text-decoration: underline; text-underline-offset: 4px; }
+.quiet-404 :focus-visible { outline: 2px solid var(--text); outline-offset: 5px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .quiet-404-progress span { animation: none; transform: scaleX(0); }
+}
